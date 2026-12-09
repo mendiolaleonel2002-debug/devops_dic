@@ -8,8 +8,8 @@ from generator.password_generator import (
 
 
 def test_password_length():
-    password = generate_password(12)
-    assert len(password) == 12
+    password = generate_password(20)
+    assert len(password) == 20
 
 
 def test_password_is_string():
